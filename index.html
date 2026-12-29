@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Profile README Generator — TZ Associates</title>
+<meta name="description" content="Fill a short form and get a clean, professional GitHub profile README in Markdown. Free, no sign-up, runs entirely in your browser. By Zilly Shah — TZ Associates.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">TZ Associates · Free tool</p>
+  <h1>GitHub Profile README Generator</h1>
+  <p class="sub">Fill the form, copy the Markdown, paste it into a repo named exactly
+  like your GitHub username. Empty fields are left out — no broken sections, no sign-up,
+  nothing leaves your browser.</p>
+</header>
+
+<main class="layout">
+  <form id="form" class="card" autocomplete="off">
+    <h2>Your details</h2>
+
+    <label>Style
+      <select id="style">
+        <option value="minimal">Minimal — clean and professional</option>
+        <option value="developer">Developer — tech stack focus</option>
+        <option value="founder" selected>Founder / Agency — centered, work-first</option>
+      </select>
+    </label>
+
+    <div class="row">
+      <label>Your name *
+        <input id="name" type="text" placeholder="Zilly Shah">
+      </label>
+      <label>GitHub username
+        <input id="username" type="text" placeholder="Tzassociates-51214">
+      </label>
+    </div>
+
+    <label>Role / tagline
+      <input id="role" type="text" placeholder="E-commerce Growth Strategist &amp; Web Developer">
+    </label>
+
+    <div class="row">
+      <label>Company / agency
+        <input id="company" type="text" placeholder="TZ Associates">
+      </label>
+      <label>Location
+        <input id="location" type="text" placeholder="Faisalabad, Pakistan">
+      </label>
+    </div>
+
+    <label>What you do — one point per line
+      <textarea id="about" rows="4" placeholder="I build Shopify stores that convert&#10;Meta Ads, CRO and automation for e-commerce brands"></textarea>
+    </label>
+
+    <label>Skills — separated by commas
+      <input id="skills" type="text" placeholder="Shopify, Meta Ads, JavaScript, n8n">
+    </label>
+
+    <label>Featured projects — one per line: Name | URL | Description
+      <textarea id="projects" rows="4" placeholder="COD Profit Calculator | https://github.com/you/repo | Real profit after RTO and ad spend"></textarea>
+    </label>
+
+    <div class="row">
+      <label>Email
+        <input id="email" type="email" placeholder="you@example.com">
+      </label>
+      <label>Website
+        <input id="website" type="url" placeholder="https://example.com">
+      </label>
+    </div>
+
+    <div class="row">
+      <label>LinkedIn URL
+        <input id="linkedin" type="url" placeholder="https://www.linkedin.com/in/you">
+      </label>
+      <label>X URL
+        <input id="x" type="url" placeholder="https://x.com/you">
+      </label>
+    </div>
+
+    <div class="row">
+      <label>Instagram URL
+        <input id="instagram" type="url" placeholder="https://instagram.com/you">
+      </label>
+      <label>YouTube URL
+        <input id="youtube" type="url" placeholder="https://youtube.com/@you">
+      </label>
+    </div>
+
+    <label class="check">
+      <input id="showStats" type="checkbox">
+      Add a GitHub stats card (external image service — optional)
+    </label>
+
+    <div class="actions">
+      <button type="button" id="sample" class="ghost">Load sample</button>
+      <button type="button" id="clear" class="ghost">Clear</button>
+    </div>
+  </form>
+
+  <section class="card output">
+    <div class="output-head">
+      <h2>Your README.md</h2>
+      <span id="count" class="count"></span>
+    </div>
+    <div id="warnings" class="warnings" hidden></div>
+    <textarea id="output" rows="26" readonly spellcheck="false"
+      aria-label="Generated README markdown"></textarea>
+    <div class="actions">
+      <button type="button" id="copy" class="primary">Copy Markdown</button>
+      <button type="button" id="download" class="ghost">Download README.md</button>
+    </div>
+    <p id="status" class="status" role="status"></p>
+    <ol class="steps">
+      <li>On GitHub, create a public repo named exactly your username.</li>
+      <li>Add a <code>README.md</code> file and paste this Markdown.</li>
+      <li>Commit — it now shows on your profile.</li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <p>Want a done-for-you profile build instead?
+  <a href="mailto:pinspiremedia1234@gmail.com">pinspiremedia1234@gmail.com</a></p>
+  <p>By <strong>Zilly Shah — TZ Associates</strong> · MIT License</p>
+</footer>
+
+<script src="generator.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
